@@ -16,10 +16,10 @@
 
 | Платформа | Установщик | Версия |
 | :--- | :--- | :--- |
-| **Windows · x64** | [Скачать для Windows](https://github.com/Larik1329/larik-chat-desktop/releases/download/v0.1.30/Larik-Chat-0.1.30-win-x64.exe) | 0.1.30 |
-| **macOS · Apple Silicon** | [Скачать для M1, M2, M3, M4 и новее](https://github.com/Larik1329/larik-chat-desktop/releases/download/v0.1.28/Larik-Chat-0.1.28-mac-arm64.dmg) | 0.1.28 |
-| **macOS · Intel** | [Скачать для Intel Mac](https://github.com/Larik1329/larik-chat-desktop/releases/download/v0.1.28/Larik-Chat-0.1.28-mac-x64.dmg) | 0.1.28 |
-| **Android · телефоны и планшеты** | [Скачать APK](https://github.com/Larik1329/larik-chat-desktop/releases/download/android-v0.1.1/Larik-Chat-0.1.1-android.apk) | 0.1.1 |
+| **Windows · x64** | [Скачать для Windows](https://github.com/Larik1329/larik-chat-desktop/releases/download/v0.1.32/Larik-Chat-0.1.32-win-x64.exe) | 0.1.32 |
+| **macOS · Apple Silicon** | [Скачать для M1, M2, M3, M4 и новее](https://github.com/Larik1329/larik-chat-desktop/releases/download/v0.1.32/Larik-Chat-0.1.32-mac-arm64.dmg) | 0.1.32 |
+| **macOS · Intel** | [Скачать для Intel Mac](https://github.com/Larik1329/larik-chat-desktop/releases/download/v0.1.32/Larik-Chat-0.1.32-mac-x64.dmg) | 0.1.32 |
+| **Android · телефоны и планшеты** | [Скачать APK](https://github.com/Larik1329/larik-chat-desktop/releases/download/android-v0.1.32/Larik-Chat-0.1.32-android.apk) | 0.1.32 |
 
 [Все версии и история изменений →](https://github.com/Larik1329/larik-chat-desktop/releases)
 
